@@ -1,5 +1,4 @@
-# need add
-Diffusion model-guided discovery of an antifungal peptide that synergizes with caspofungin
+# Diffusion model-guided discovery of an antifungal peptide that synergizes with caspofungin
 need add.
 Antifungal peptides offer a potential route to expand the limited antifungal armamentarium, yet generative peptide research has focused predominantly on antibacterial activity, leaving antifungal peptide discovery and its integration with downstream mechanistic comparatively underexplored. Here, we addressed these limitations by integrating diffusion-based peptide generation and experimental validation with mechanistic characterization and mechanism-guided combination therapy. A diffusion-based pipeline generated and computationally prioritized peptide candidates, and experimental screening of the top 20 identified 10 active peptides. AMP10 emerged as the lead based on its broad antifungal spectrum and favorable mammalian-cell compatibility. Mechanistic studies revealed that AMP10 acted through a multistep, lipid-dependent mode of action involving fungal-surface association, membrane depolarization and structural damage. Of note, AMP10 showed strong synergy with caspofungin across multiple Candida species. Caspofungin increased AMP10 accessibility and amplified its membrane-disruptive activity, whereas transcriptomic and genetic data suggest that, following intracellular entry, AMP10 may compromise vesicle-trafficking-dependent adaptation to caspofungin stress. Their combination treatment reduced renal fungal burden and improved survival in a murine model of systemic candidiasis. Together, these findings establish an integrated framework for translating computationally generated antifungal peptides into mechanism-informed combination therapies.
 ## Installation
@@ -21,7 +20,7 @@ conda install -c conda-forge -c bioconda cd-hit=4.8.1 -y
 
 ## Data
 
-Download the data file from [this link]([http://xx.xx.xx](https://drive.google.com/file/d/1Ca8wr94oXE-epMVM1jyBQRrh0TjqPd3G/view?usp=drive_link)) and extract it:
+Download the data file from [this link]([[http://xx.xx.xx](https://drive.google.com/file/d/1Ca8wr94oXE-epMVM1jyBQRrh0TjqPd3G/view?usp=drive_link)]) and extract it:
 
 ```bash
 tar xvf data.tar
